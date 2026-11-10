@@ -5,6 +5,7 @@ I'm a high school student with a deep passion for coding and technology. I love 
 
 -  Located in **Częstochowa, Poland**
 - Graduated from **Liceum w Chmurze** (IT & Advanced English) in 2026
+- Currently attending **Politechnika Częstochowska** (IT course)
 - Bilingual: **Polish** (Native) & **English** (C1)
 
 ---
