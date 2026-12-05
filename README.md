@@ -1,7 +1,7 @@
 # Hi there, I'm Monika Mąka
 ### Ambitious Programmer | Hardware & Software Enthusiast 
 
-I'm a high school student with a deep passion for coding and technology. I love turning ideas into working projects - whether that means deploying scalable software to a cluster or soldering components for custom electronics. 
+I'm a university student with a deep passion for coding and technology. I love turning ideas into working projects - whether that means deploying scalable software to a cluster or soldering components for custom electronics. 
 
 -  Located in **Częstochowa, Poland**
 - Graduated from **Liceum w Chmurze** (IT & Advanced English) in 2026
